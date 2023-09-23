@@ -2,9 +2,10 @@
 ### 安装编译环境
 > [OHOL所需编译环境](http://onehouronelife.com/compileNotes.php?nocounter=1)  
 
-在 Ubuntu 上，我们需要这些软件包：  
+在 `Ubuntu` 上，我们需要这些软件包：  
 * git
 * g++
+* make
 * imagemagick
 * xclip
 * libsdl1.2-dev
@@ -30,7 +31,7 @@ sudo apt-get install libegl1-mesa-dev
 sudo apt-get install libglut-dev
 ```
 _上述某些附加包不是必须的，为了方便，我们可以都安装它们。_  
-**或者**  
+** 官网提供的残缺版本 **
 ```shell
 sudo apt-get install git g++ imagemagick xclip libsdl1.2-dev libglu1-mesa-dev libgl1-mesa-dev
 ```
