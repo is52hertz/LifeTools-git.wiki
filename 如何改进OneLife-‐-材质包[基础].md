@@ -13,12 +13,14 @@
 
 ## graphics - 主材质
 它包含了`OneHourOneLife`与`OneEditor`**显示界面**、**状态栏**、**教程提示**的图片。  
-例如：  
-<img src="https://i.postimg.cc/RZHDQw5n/instructions.png" alt="快捷键提示图片-instructions.tga" width="300" height="300">
+<img src="https://i.postimg.cc/RZHDQw5n/instructions.png" alt="快捷键提示图片-instructions.tga" width="200" height="200">
 ## ground 与 groundTileCache - 地块图片
-它用于显示**游戏内地块**图片。
+它用于显示**游戏内地块**图片。  
+<img src="https://github.com/is52hertz/LifeTools-git/assets/144510573/4edd2219-fe53-497d-96c0-17eae36b3178" alt="地块显示图片-ground-0.tga" width="200" height="200">
 
 ## sprites - 图元
+<img src="https://github.com/is52hertz/LifeTools-git/assets/144510573/02cac6e5-8ddb-4b92-b944-fcab523a2bee" alt="醋栗树-143.tga" width="100" height="100">
+
 ### 什么是图元？
 图元是组成物品图片的零件。  
 一个图元由**一个图片**与**一个线层**组成。
