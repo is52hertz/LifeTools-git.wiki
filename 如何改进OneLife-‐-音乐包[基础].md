@@ -8,6 +8,7 @@
 它们通常处于OneHourOneLife的主目录下：
 > `music/` 音乐  
 > `sounds/` 声音  
+> `otherSounds/` 其它声音
 <sub>区分：`音乐`是较长的音频，`声音`是较短的音频。`声音`是游戏内`Objects`被使用、食用等发出的。</sub>
 
 ## music - 音乐
@@ -23,3 +24,12 @@ https://github.com/is52hertz/LifeTools-git/assets/144510573/1fdf539d-60ca-4675-8
 <sub>由于Github不支持`.OGG`，所以转换为`.MP4`格式上传。</sub>
 
 https://github.com/is52hertz/LifeTools-git/assets/144510573/2e563e43-0aef-4497-9112-e84aa456f3c5
+
+## otherSounds - 其它声音
+它包含了`OneHourOneLife`游戏播放的较短提示音频。  
+例如：  
+<sub>由于Github不支持`.OGG`，所以转换为`.MP4`格式上传。</sub>
+
+https://github.com/is52hertz/LifeTools-git/assets/144510573/2c70b557-a033-48ee-8f09-5d053ef2cbd8
+
+
